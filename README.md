@@ -78,6 +78,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+<img width="1920" height="1080" alt="digi ex 2" src="https://github.com/user-attachments/assets/1fb38572-fbd6-4215-abb2-043b03558cfc" />
 
 
  
